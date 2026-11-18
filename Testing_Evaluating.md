@@ -1,0 +1,1 @@
+<!-- In this file, I will show that my system actually works by logging test results for my formulas, SQL searches, and dashboard filters. I will finish with my own reflection on how well my spreadsheet, database, and dashboard worked together, plus feedback from a classmate who tested my dashboard. -->
