@@ -1,0 +1,1 @@
+<!-- This is where I will list every table and column in my relational database. For each field, I will document its data type, size/format, whether it is a Primary or Foreign Key, a short description, and an example value.  -->
