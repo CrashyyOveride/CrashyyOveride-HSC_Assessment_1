@@ -11,7 +11,7 @@ ___An incremental tracking log documenting the development, structural pivots, t
 
 # Journal Entry: Nov 10 - Nov 20, 2026
 
-### Project: Selecting and Researching Dataset with insights into turning raw numbers into a story.
+### Project: Dataset Selection and Research: Transforming Raw Numbers into Insights
 ---
 
 ### Current Progress
