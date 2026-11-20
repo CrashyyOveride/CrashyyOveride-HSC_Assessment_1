@@ -28,3 +28,25 @@ I relied on cloud platforms to store, back up, and share my project safely. I us
 ### How I Kept the Data Safe and My Evaluation
 To protect my work and keep the dataset accurate, I kept my GitHub repository set to Private while I was building the project so nobody else could edit or delete my files. When sharing my live dashboard and Google Drive links, I set the permissions to View and Comment Only so teachers or classmates could review my work without accidentally changing the underlying data. I also protected my accounts with two-factor authentication and put a password on my relational database file. Overall, storing my system in the cloud made backups and live sharing super convenient, and locking down the edit permissions prevented any unauthorised changes to my data.
 
+# Relational Database Schema
+
+## Why I Designed a 4-Table Relational Database
+In the raw BOM CSV file, every single 6-hourly GPS observation repeats the exact same cyclone name, disturbance ID, category details, and coastal region over and over again. Keeping everything in one flat table would waste storage space and create a high risk of update errors. By normalising the dataset into four separate linked tables, each piece of information is stored once and connected cleanly using Primary Keys (PK) and Foreign Keys (FK) with referential integrity enforced.
+
+## How My Tables Connect
+I structured my database around three One-to-Many (1:M) relationships so no observation can ever exist without a valid cyclone, severity category, or coastal region:
+
+### Cyclones to Observations (`tbl_Cyclones` to `tbl_Observations`)
+Each storm in `tbl_Cyclones` gets its own unique `DISTURBANCE_ID` as a Primary Key. I placed that same `DISTURBANCE_ID` as a Foreign Key inside `tbl_Observations` so all the 6-hourly GPS points, wind speeds, and pressure readings link straight back to the single cyclone they belong to.
+
+### Categories to Observations (`tbl_Categories` to `tbl_Observations`)
+Instead of typing out long damage descriptions on thousands of rows, I stored the five Australian cyclone categories once in `tbl_Categories` using `Category_Level` as the Primary Key. Connecting that to the `Category_Level` Foreign Key in `tbl_Observations` lets me pull the official category details into my queries and reports automatically.
+
+### Coastal Regions to Observations (`tbl_NSW_Coastal_Regions` to `tbl_Observations`)
+I set up `tbl_NSW_Coastal_Regions` with `Region_ID` as the Primary Key to store the four latitude zones (`OUTSIDE_NSW`, `NSW_NORTH_RIVERS`, `NSW_MID_HUNTER`, and `NSW_SYDNEY_SOUTH`). Linking this to the `Region_ID` Foreign Key in `tbl_Observations` makes it easy for NSW SES and insurance analysts to filter storms by NSW coastal region.
+
+<img width="841" height="583" alt="Screenshot 2026-11-20 at 10 16 47 pm" src="https://github.com/user-attachments/assets/6172002a-7e23-4416-92d0-b863dd99c08c" />
+
+
+
+
