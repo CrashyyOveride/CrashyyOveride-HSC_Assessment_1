@@ -5,7 +5,7 @@
 # Data Origin, Reliability, and Validity
 
 ### Official Source and Collection Methods
-The primary dataset used in this project is the Australian Tropical Cyclone Database (`IDCKMSTM0S.csv`), published by the Australian Bureau of Meteorology (BOM). The BOM compiles these records using meteorological satellites, coastal weather radar networks, automated weather stations, ocean buoys, and ship or aircraft reconnaissance reports, which are logged under the `DATA_SRC` attribute.
+The primary dataset that is being used in this project is the Australian Tropical Cyclone Database, which is referred to `IDCKMSTM0S.csv` Created by the Australian Bureau of Meteorology (BOM). The BOM complies these records using satellites that are made for the intention of strong cyclone tracking, coastal weather radar networks, weather stations, and ship or aircraft reports, which are logged under the attribute `DATA_SRC` 
 
 ### Reliability and Validity
 Because the BOM is an official Australian Government scientific agency, its data adheres to strict World Meteorological Organization (WMO) standards and undergoes ongoing quality checks
