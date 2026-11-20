@@ -7,8 +7,3 @@
 
 # Official Bureau of Meteorology - (BOM)
 
-
-# Problem Statement
-*QUESTION:*
-<br>
-Are Australian tropical cyclones intensifying into severe Category 4–5 systems and tracking further south toward populated coastlines between 1964 and 2026, and how should these trends inform risk and response strategies for Australian insurance companies and emergency services?
