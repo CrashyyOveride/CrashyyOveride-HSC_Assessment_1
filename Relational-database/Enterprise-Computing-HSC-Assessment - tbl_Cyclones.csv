@@ -1,754 +1,754 @@
-,,,NAME,DISTURBANCE_ID,Region_ID
-,,,BESSIE,AU196364_02U,Western Australia
-,,,AUDREY,AU196364_03U,Queensland / Coral Sea
-,,,BERTHE,AU196364_04U,Queensland / Coral Sea
-,,,DORA,AU196364_05U,Queensland / Coral Sea
-,,,EVA,AU196364_06U,Western Australia
-,,,CARMEN,AU196364_07U,Northern Territory
-,,,HAZEL,AU196364_08U,Western Australia
-,,,GERTIE,AU196364_09U,Queensland / Coral Sea
-,,,KATIE,AU196364_10U,Western Australia
-,,,HENRIETTA,AU196364_11U,Queensland / Coral Sea
-,,,RITA,AU196465_01U,Western Australia
-,,,FLORA,AU196465_02U,Northern Territory
-,,,UNA,AU196465_04U,Western Australia
-,,,UNNAMED,AU196465_05U,Queensland / Coral Sea
-,,,JUDY,AU196465_07U,Queensland / Coral Sea
-,,,MARIE,AU196465_09U,Northern Territory
-,,,DOLLY,AU196465_10U,Western Australia
-,,,JOAN,AU196465_12U,Western Australia
-,,,MAVIS,AU196465_13U,Western Australia
-,,,RUTH,AU196465_14U,Western Australia
-,,,AMANDA,AU196566_02U,Northern Territory
-,,,CAROL-DAISY,AU196566_04U,Western Australia
-,,,JOY,AU196566_07U,Western Australia
-,,,LISA,AU196566_08U,Western Australia
-,,,BETTY,AU196566_10U,Northern Territory
-,,,CONNIE,AU196566_11U,Queensland / Coral Sea
-,,,MARTHA,AU196566_12U,Western Australia
-,,,NANCY,AU196566_13U,Western Australia
-,,,NELLIE,AU196566_14U,Western Australia
-,,,SANDRA,AU196566_15U,Western Australia
-,,,SHIRLEY,AU196566_16U,Western Australia
-,,,ANGELA,AU196667_01U,Queensland / Coral Sea
-,,,DELILAH,AU196667_04U,Western Australia
-,,,EDITH,AU196667_05U,Western Australia
-,,,ELSIE,AU196667_06U,Western Australia
-,,,DINAH,AU196667_07U,Queensland / Coral Sea
-,,,BARBARA,AU196667_08U,Queensland / Coral Sea
-,,,GWEN,AU196667_09U,Western Australia
-,,,ELAINE,AU196667_10U,Queensland / Coral Sea
-,,,CYNTHIA,AU196667_11U,Northern Territory
-,,,DULCIE,AU196667_12U,Queensland / Coral Sea
-,,,GLENDA,AU196667_13U,Queensland / Coral Sea
-,,,LAURA,AU196667_14U,Western Australia
-,,,ANNIE,AU196768_01U,Queensland / Coral Sea
-,,,UNNAMED,AU196768_02U,Queensland / Coral Sea
-,,,UNNAMED,AU196768_03U,Queensland / Coral Sea
-,,,BETSY,AU196768_05U,Western Australia
-,,,BRENDA,AU196768_06U,Queensland / Coral Sea
-,,,BERTHA,AU196768_07U,Western Australia
-,,,DOREEN,AU196768_08U,Western Australia
-,,,DIXIE,AU196768_10U,Queensland / Coral Sea
-,,,UNNAMED,AU196768_11U,Northern Territory
-,,,ELLA,AU196768_12U,Western Australia
-,,,UNNAMED,AU196768_13U,Queensland / Coral Sea
-,,,GINA,AU196768_14U,Western Australia
-,,,BONNIE,AU196768_15U,Northern Territory
-,,,UNNAMED,AU196768_17U,Queensland / Coral Sea
-,,,GISELE,AU196768_18U,Queensland / Coral Sea
-,,,ADELE,AU196869_01U,Queensland / Coral Sea
-,,,AMBER,AU196869_03U,Western Australia
-,,,BEATIE,AU196869_04U,Western Australia
-,,,CHERI,AU196869_05U,Western Australia
-,,,BRIDGET,AU196869_07U,Queensland / Coral Sea
-,,,COLLEEN,AU196869_08U,Queensland / Coral Sea
-,,,GLADYS,AU196869_10U,Western Australia
-,,,IRENE,AU196869_11U,Queensland / Coral Sea
-,,,AUDREY,AU196869_12U,Northern Territory
-,,,Leonie,AU196869_14,Western Australia
-,,,LEONIE,AU196869_14U,Western Australia
-,,,UNNAMED,AU196869_15U,Queensland / Coral Sea
-,,,UNNAMED,AU196869_16U,Queensland / Coral Sea
-,,,ESTHER,AU196869_17U,Queensland / Coral Sea
-,,,UNNAMED,AU196970_01U,Queensland / Coral Sea
-,,,ADA,AU196970_02U,Queensland / Coral Sea
-,,,GLYNIS,AU196970_03U,Western Australia
-,,,INGRID,AU196970_04U,Western Australia
-,,,DAWN,AU196970_05U,Queensland / Coral Sea
-,,,FLORENCE,AU196970_06U,Queensland / Coral Sea
-,,,UNNAMED,AU196970_07U,Queensland / Coral Sea
-,,,CINDY,AU196970_08U,Northern Territory
-,,,ISA,AU196970_09U,Queensland / Coral Sea
-,,,LULU,AU196970_10U,Western Australia
-,,,DIANE,AU196970_11U,Western Australia
-,,,JUDY,AU196970_12U,Western Australia
-,,,KATHY,AU196970_13U,Western Australia
-,,,ANDREA,AU197071_01U,Western Australia
-,,,CARMEN,AU197071_02U,Western Australia
-,,,BEVERLEY-EVA,AU197071_03U,Western Australia
-,,,JANET,AU197071_05U,Western Australia
-,,,LORIS,AU197071_06U,Western Australia
-,,,MYRTLE,AU197071_07U,Western Australia
-,,,POLLY,AU197071_08U,Western Australia
-,,,RITA,AU197071_09U,Western Australia
-,,,SHEILA,AU197071_10U,Western Australia
-,,,AGGIE,AU197071_11U,Northern Territory
-,,,DORA,AU197071_12U,Queensland / Coral Sea
-,,,GERTIE,AU197071_13U,Queensland / Coral Sea
-,,,IDA,AU197071_15U,Queensland / Coral Sea
-,,,FIONA,AU197071_16U,Queensland / Coral Sea
-,,,YVONNE,AU197071_17U,Western Australia
-,,,MAGGIE-MURIEL,AU197071_18U,Western Australia
-,,,LENA,AU197071_19U,Queensland / Coral Sea
-,,,MAVIS,AU197071_20U,Western Australia
-,,,KITTY,AU197172_02U,Northern Territory
-,,,SALLY,AU197172_04U,Western Australia
-,,,ALTHEA,AU197172_05U,Queensland / Coral Sea
-,,,BRONWYN,AU197172_06U,Queensland / Coral Sea
-,,,CARLOTTA,AU197172_07U,Queensland / Coral Sea
-,,,WENDY,AU197172_08U,Queensland / Coral Sea
-,,,DAISY,AU197172_09U,Queensland / Coral Sea
-,,,TESSIE,AU197172_10U,Western Australia
-,,,VICKY,AU197172_11U,Western Australia
-,,,ANGELA,AU197172_12U,Western Australia
-,,,BELINDA,AU197172_13U,Western Australia
-,,,EMILY,AU197172_15U,Queensland / Coral Sea
-,,,CAROL,AU197172_16U,Western Australia
-,,,FAITH,AU197172_17U,Queensland / Coral Sea
-,,,GAIL,AU197172_18U,Queensland / Coral Sea
-,,,HANNAH,AU197172_19U,Queensland / Coral Sea
-,,,IDA,AU197172_20U,Queensland / Coral Sea
-,,,JEAN,AU197273_02U,Western Australia
-,,,KERRY,AU197273_03U,Western Australia
-,,,ADELINE,AU197273_05U,Northern Territory
-,,,MAUD,AU197273_06U,Western Australia
-,,,KIRSTY,AU197273_07U,Queensland / Coral Sea
-,,,LEAH,AU197273_08U,Western Australia
-,,,MADGE,AU197273_09U,Western Australia
-,,,NELLIE,AU197273_10U,Western Australia
-,,,BELLA,AU197273_11U,Northern Territory
-,,,PAULA,AU197273_12U,Western Australia
-,,,MARCELLE,AU197273_14U,Western Australia
-,,,UNNAMED,AU197273_15U,Western Australia
-,,,INES,AU197374_01U,Western Australia
-,,,ANNIE,AU197374_02U,Western Australia
-,,,BERYL,AU197374_03U,Western Australia
-,,,NATALIE,AU197374_04U,Queensland / Coral Sea
-,,,CECILY,AU197374_05U,Western Australia
-,,,UNA,AU197374_06U,Queensland / Coral Sea
-,,,DEIDRE,AU197374_07U,Western Australia
-,,,ERICA,AU197374_08U,Western Australia
-,,,FIONA-GWENDA,AU197374_09U,Western Australia
-,,,VERA,AU197374_10U,Queensland / Coral Sea
-,,,WANDA,AU197374_11U,Queensland / Coral Sea
-,,,PAM,AU197374_12U,Queensland / Coral Sea
-,,,YVONNE,AU197374_13U,Queensland / Coral Sea
-,,,HELEN,AU197374_14U,Western Australia
-,,,ZOE,AU197374_15U,Queensland / Coral Sea
-,,,ISOBEL,AU197374_16U,Western Australia
-,,,JESSIE,AU197374_17U,Western Australia
-,,,JENNY,AU197374_18U,Western Australia
-,,,ALICE,AU197374_19U,Queensland / Coral Sea
-,,,MARCIA,AU197475_01U,Western Australia
-,,,NORAH,AU197475_02U,Western Australia
-,,,PENNY,AU197475_03U,Western Australia
-,,,SELMA,AU197475_04U,Western Australia
-,,,TRACY,AU197475_05U,Northern Territory
-,,,FLORA,AU197475_06U,Queensland / Coral Sea
-,,,ROBYN,AU197475_07U,Western Australia
-,,,GLORIA,AU197475_08U,Queensland / Coral Sea
-,,,SHIRLEY,AU197475_09U,Western Australia
-,,,TRIXIE,AU197475_10U,Western Australia
-,,,WILMA,AU197475_12U,Northern Territory
-,,,VIDA,AU197475_13U,Western Australia
-,,,BEVERLEY,AU197475_14U,Western Australia
-,,,AMELIA,AU197475_15U,Northern Territory
-,,,CLARA,AU197475_16U,Western Australia
-,,,DENISE,AU197475_17U,Western Australia
-,,,RAY,AU197576_01U,Western Australia
-,,,JOAN,AU197576_02U,Western Australia
-,,,KIM,AU197576_03U,Northern Territory
-,,,SUE,AU197576_04U,Western Australia
-,,,DAVID,AU197576_06U,Queensland / Coral Sea
-,,,VANESSA,AU197576_07U,Western Australia
-,,,ALAN,AU197576_08U,Queensland / Coral Sea
-,,,BETH,AU197576_09U,Queensland / Coral Sea
-,,,WALLY,AU197576_10U,Western Australia
-,,,COLIN,AU197576_11U,Queensland / Coral Sea
-,,,ALICE,AU197576_12U,Western Australia
-,,,DAWN,AU197576_13U,Queensland / Coral Sea
-,,,WATOREA,AU197576_15U,Queensland / Coral Sea
-,,,CAROL,AU197576_16U,Western Australia
-,,,HOPE,AU197576_17U,NSW - North Rivers
-,,,LINDA,AU197576_18U,Western Australia
-,,,HARRY,AU197677_01U,Western Australia
-,,,TED,AU197677_02U,Queensland / Coral Sea
-,,,IRENE,AU197677_03U,Western Australia
-,,,JUNE,AU197677_04U,Queensland / Coral Sea
-,,,KEITH,AU197677_05U,Queensland / Coral Sea
-,,,LILY,AU197677_06U,Queensland / Coral Sea
-,,,MILES,AU197677_07U,Queensland / Coral Sea
-,,,NANCY,AU197677_08U,Queensland / Coral Sea
-,,,JACK,AU197677_09U,Western Australia
-,,,KAREN,AU197677_10U,Western Australia
-,,,OTTO,AU197677_11U,Queensland / Coral Sea
-,,,LEO,AU197677_12U,Western Australia
-,,,VERNA,AU197677_13U,Northern Territory
-,,,TOM,AU197778_01U,Queensland / Coral Sea
-,,,SAM,AU197778_02U,Western Australia
-,,,TRUDY,AU197778_03U,Western Australia
-,,,VERN,AU197778_04U,Western Australia
-,,,GWEN,AU197778_05U,Queensland / Coral Sea
-,,,WINNIE,AU197778_06U,Western Australia
-,,,ALBY,AU197778_07U,Western Australia
-,,,BRENDA,AU197778_08U,Western Australia
-,,,HAL,AU197778_09U,Queensland / Coral Sea
-,,,PETER,AU197879_01U,Queensland / Coral Sea
-,,,GRETA,AU197879_02U,Queensland / Coral Sea
-,,,GORDON,AU197879_03U,Queensland / Coral Sea
-,,,ROSA,AU197879_04U,Northern Territory
-,,,KERRY,AU197879_05U,Queensland / Coral Sea
-,,,HAZEL,AU197879_06U,Western Australia
-,,,IVAN,AU197879_07U,Western Australia
-,,,STAN,AU197879_08U,Queensland / Coral Sea
-,,,IDYLLE,AU197879_09U,Western Australia
-,,,JANE,AU197879_10U,Western Australia
-,,,KEVIN,AU197879_11U,Western Australia
-,,,VIOLA,AU197980_02U,Western Australia
-,,,WILF,AU197980_03U,Western Australia
-,,,PAUL,AU197980_04U,Queensland / Coral Sea
-,,,AMY,AU197980_05U,Western Australia
-,,,BRIAN,AU197980_06U,Western Australia
-,,,CLARA,AU197980_07U,Western Australia
-,,,DEAN,AU197980_08U,Western Australia
-,,,RUTH,AU197980_09U,Queensland / Coral Sea
-,,,ENID,AU197980_10U,Western Australia
-,,,FRED,AU197980_11U,Western Australia
-,,,SIMON,AU197980_12U,Queensland / Coral Sea
-,,,SINA,AU197980_13U,Queensland / Coral Sea
-,,,DORIS-GLORIA,AU197980_14U,Western Australia
-,,,UNNAMED,AU197980_15U,Northern Territory
-,,,ALICE,AU198081_01U,Western Australia
-,,,CAROL,AU198081_03U,Western Australia
-,,,DAN,AU198081_04U,Western Australia
-,,,EDNA,AU198081_05U,Western Australia
-,,,FELIX,AU198081_06U,Western Australia
-,,,MABEL,AU198081_07U,Western Australia
-,,,EDDIE,AU198081_08U,Queensland / Coral Sea
-,,,CLIFF,AU198081_09U,Queensland / Coral Sea
-,,,NEIL,AU198081_10U,Western Australia
-,,,FREDA,AU198081_11U,Queensland / Coral Sea
-,,,MAX,AU198081_12U,Western Australia
-,,,OLGA,AU198081_13U,Western Australia
-,,,PADDY,AU198081_14U,Western Australia
-,,,AMELIA,AU198182_03U,Northern Territory
-,,,UNNAMED,AU198182_04U,Northern Territory
-,,,CHRIS,AU198182_05U,Western Australia
-,,,BRUNO,AU198182_06U,Western Australia
-,,,DAPHNE-FIFI,AU198182_07U,Western Australia
-,,,ERROL,AU198182_08U,Western Australia
-,,,ABIGAIL,AU198182_09U,Queensland / Coral Sea
-,,,GRAHAM,AU198182_10U,Western Australia
-,,,CORAL,AU198182_11U,Northern Territory
-,,,HARRIET,AU198182_12U,Western Australia
-,,,IAN,AU198182_13U,Western Australia
-,,,BERNIE,AU198182_14U,Queensland / Coral Sea
-,,,DOMINIC,AU198182_15U,Queensland / Coral Sea
-,,,CLAUDIA,AU198182_17U,Queensland / Coral Sea
-,,,JANE,AU198283_01U,Western Australia
-,,,DES,AU198283_02U,Queensland / Coral Sea
-,,,ELINOR,AU198283_03U,Queensland / Coral Sea
-,,,KEN,AU198283_04U,Western Australia
-,,,LENA,AU198283_05U,Western Australia
-,,,NAOMI,AU198283_06U,Western Australia
-,,,MONTY,AU198283_07U,Western Australia
-,,,OSCAR,AU198384_01U,Western Australia
-,,,PEARL,AU198384_02U,Western Australia
-,,,QUENTON,AU198384_03U,Western Australia
-,,,FRITZ,AU198384_04U,Queensland / Coral Sea
-,,,ESTHER,AU198384_05U,Western Australia
-,,,UNNAMED,AU198384_06U,Western Australia
-,,,TIM,AU198384_08U,Western Australia
-,,,GRACE,AU198384_09U,Queensland / Coral Sea
-,,,VIVIENNE,AU198384_10U,Western Australia
-,,,WILLY,AU198384_11U,Western Australia
-,,,ANNETTE,AU198384_12U,Western Australia
-,,,HARVEY,AU198384_13U,Queensland / Coral Sea
-,,,BOBBY,AU198384_14U,Western Australia
-,,,INGRID,AU198384_15U,Queensland / Coral Sea
-,,,CHLOE,AU198384_16U,Western Australia
-,,,FERDINAND,AU198384_17U,Northern Territory
-,,,JIM,AU198384_18U,Queensland / Coral Sea
-,,,DARYL,AU198384_19U,Western Australia
-,,,KATHY,AU198384_21U,Queensland / Coral Sea
-,,,LANCE,AU198384_22U,Queensland / Coral Sea
-,,,EMMA,AU198485_01U,Western Australia
-,,,FRANK,AU198485_02U,Western Australia
-,,,MONICA,AU198485_03U,Queensland / Coral Sea
-,,,NIGEL,AU198485_04U,Queensland / Coral Sea
-,,,ODETTE,AU198485_05U,Queensland / Coral Sea
-,,,GERTIE,AU198485_06U,Western Australia
-,,,HUBERT,AU198485_07U,Western Australia
-,,,ISOBEL,AU198485_08U,Western Australia
-,,,JACOB,AU198485_09U,Western Australia
-,,,PIERRE,AU198485_10U,Queensland / Coral Sea
-,,,REBECCA,AU198485_11U,Queensland / Coral Sea
-,,,KIRSTY,AU198485_12U,Western Australia
-,,,LINDSAY,AU198485_13U,Western Australia
-,,,SANDY,AU198485_14U,Northern Territory
-,,,TANYA,AU198485_15U,Queensland / Coral Sea
-,,,MARGOT,AU198485_16U,Western Australia
-,,,GRETEL,AU198485_17U,Northern Territory
-,,,NICHOLAS,AU198586_01U,Western Australia
-,,,OPHELIA,AU198586_02U,Western Australia
-,,,PANCHO,AU198586_03U,Western Australia
-,,,HECTOR,AU198586_04U,Western Australia
-,,,VERNON,AU198586_05U,Queensland / Coral Sea
-,,,WINIFRED,AU198586_06U,Queensland / Coral Sea
-,,,RHONDA,AU198586_07U,Western Australia
-,,,SELWYN,AU198586_08U,Western Australia
-,,,TIFFANY,AU198586_09U,Western Australia
-,,,ALFRED,AU198586_10U,Queensland / Coral Sea
-,,,VICTOR,AU198586_11U,Western Australia
-,,,ALISON,AU198586_12U,Western Australia
-,,,MANU,AU198586_13U,Queensland / Coral Sea
-,,,BILLY-LILA,AU198586_14U,Western Australia
-,,,NAMU,AU198586_15U,Queensland / Coral Sea
-,,,CONNIE,AU198687_01U,Western Australia
-,,,IRMA,AU198687_02U,Northern Territory
-,,,DAMIEN,AU198687_03U,Western Australia
-,,,JASON,AU198687_04U,Queensland / Coral Sea
-,,,ELSIE,AU198687_05U,Western Australia
-,,,KAY,AU198687_06U,Western Australia
-,,,BLANCH,AU198687_07U,Queensland / Coral Sea
-,,,AGI,AU198788_01U,Queensland / Coral Sea
-,,,FREDERIC,AU198788_02U,Western Australia
-,,,GWENDA,AU198788_03U,Western Australia
-,,,CHARLIE,AU198788_04U,Queensland / Coral Sea
-,,,HERBIE,AU198788_05U,Western Australia
-,,,ILONA,AU198889_01U,Western Australia
-,,,DELILAH,AU198889_02U,Queensland / Coral Sea
-,,,JOHN,AU198889_03U,Western Australia
-,,,KIRRILY,AU198889_04U,Western Australia
-,,,LEON,AU198889_05U,Western Australia
-,,,HARRY,AU198889_06U,Queensland / Coral Sea
-,,,MARCIA,AU198889_07U,Western Australia
-,,,NED,AU198889_08U,Western Australia
-,,,AIVU,AU198889_09U,Queensland / Coral Sea
-,,,ORSON,AU198889_10U,Western Australia
-,,,MEENA,AU198889_11U,Queensland / Coral Sea
-,,,ERNIE,AU198889_12U,Queensland / Coral Sea
-,,,Barisaona,AU198889_13U,Western Australia
-,,,PEDRO,AU198990_01U,Western Australia
-,,,FELICITY,AU198990_02U,Queensland / Coral Sea
-,,,ROSITA,AU198990_03U,Western Australia
-,,,SAM,AU198990_04U,Western Australia
-,,,NANCY,AU198990_05U,Queensland / Coral Sea
-,,,GREG,AU198990_06U,Queensland / Coral Sea
-,,,VINCENT,AU198990_07U,Western Australia
-,,,WALTER,AU198990_08U,Western Australia
-,,,HILDA,AU198990_09U,Queensland / Coral Sea
-,,,IVOR,AU198990_10U,Queensland / Coral Sea
-,,,ALEX,AU198990_11U,Western Australia
-,,,BESSI,AU198990_12U,Western Australia
-,,,TINA,AU198990_13U,Western Australia
-,,,LAURENCE,AU199091_01U,Western Australia
-,,,JOY,AU199091_02U,Queensland / Coral Sea
-,,,CHRIS,AU199091_03U,Western Australia
-,,,DAPHNE,AU199091_04U,Western Australia
-,,,KELVIN,AU199091_05U,Queensland / Coral Sea
-,,,ELMA,AU199091_06U,Western Australia
-,,,ERROL,AU199091_07U,Western Australia
-,,,MARIAN,AU199091_08U,Western Australia
-,,,FIFI,AU199091_09U,Western Australia
-,,,LISA,AU199091_10U,Queensland / Coral Sea
-,,,GRAHAM,AU199192_01U,Western Australia
-,,,MARK,AU199192_02U,Queensland / Coral Sea
-,,,BETSY,AU199192_03U,Queensland / Coral Sea
-,,,DAMAN,AU199192_04U,Queensland / Coral Sea
-,,,HARRIET,AU199192_05U,Western Australia
-,,,IAN,AU199192_06U,Western Australia
-,,,ESAU,AU199192_07U,Queensland / Coral Sea
-,,,FRAN,AU199192_08U,Queensland / Coral Sea
-,,,NEVILLE,AU199192_09U,Western Australia
-,,,JANE,AU199192_10U,Western Australia
-,,,KEN,AU199293_01U,Western Australia
-,,,NINA,AU199293_02U,Queensland / Coral Sea
-,,,LENA,AU199293_03U,Western Australia
-,,,OLIVER,AU199293_04U,Queensland / Coral Sea
-,,,POLLY,AU199293_05U,Queensland / Coral Sea
-,,,ROGER,AU199293_06U,Queensland / Coral Sea
-,,,MONTY,AU199293_07U,Western Australia
-,,,ADEL,AU199293_08U,Queensland / Coral Sea
-,,,NAOMI,AU199394_01U,Western Australia
-,,,REWA,AU199394_02U,Queensland / Coral Sea
-,,,OSCAR,AU199394_03U,Western Australia
-,,,PEARL,AU199394_04U,Western Australia
-,,,QUENTON,AU199394_05U,Western Australia
-,,,SADIE,AU199394_06U,Queensland / Coral Sea
-,,,THEODORE,AU199394_07U,Queensland / Coral Sea
-,,,SHARON,AU199394_08U,Western Australia
-,,,TIM,AU199394_09U,Western Australia
-,,,VIVIENNE,AU199394_10U,Western Australia
-,,,WILLY,AU199394_11U,Western Australia
-,,,ANNETTE,AU199495_01U,Western Australia
-,,,BOBBY,AU199495_02U,Western Australia
-,,,VIOLET,AU199495_03U,Queensland / Coral Sea
-,,,WARREN,AU199495_04U,Queensland / Coral Sea
-,,,CHLOE,AU199495_05U,Western Australia
-,,,AGNES,AU199495_06U,Queensland / Coral Sea
-,,,DARYL,AU199596_01U,Western Australia
-,,,EMMA,AU199596_02U,Western Australia
-,,,FRANK,AU199596_03U,Western Australia
-,,,GERTIE,AU199596_04U,Northern Territory
-,,,BARRY,AU199596_05U,Queensland / Coral Sea
-,,,HUBERT,AU199596_06U,Western Australia
-,,,CELESTE,AU199596_07U,Queensland / Coral Sea
-,,,ISOBEL,AU199596_09U,Western Australia
-,,,JACOB,AU199596_10U,Western Australia
-,,,DENNIS,AU199596_11U,Queensland / Coral Sea
-,,,KIRSTY,AU199596_12U,Western Australia
-,,,ETHEL,AU199596_13U,Queensland / Coral Sea
-,,,OLIVIA,AU199596_14U,Western Australia
-,,,JENNA,AU199596_15U,Western Australia
-,,,LINDSAY,AU199697_01U,Western Australia
-,,,MELANIE,AU199697_02U,Western Australia
-,,,NICHOLAS,AU199697_03U,Western Australia
-,,,OPHELIA,AU199697_04U,Western Australia
-,,,FERGUS,AU199697_05U,Queensland / Coral Sea
-,,,PHIL,AU199697_06U,Western Australia
-,,,RACHEL,AU199697_07U,Western Australia
-,,,DRENA,AU199697_08U,Queensland / Coral Sea
-,,,PANCHO,AU199697_09U,Western Australia
-,,,GILLIAN,AU199697_10U,Queensland / Coral Sea
-,,,ITA,AU199697_11U,Queensland / Coral Sea
-,,,JUSTIN,AU199697_12U,Queensland / Coral Sea
-,,,RHONDA,AU199697_13U,Western Australia
-,,,UNNAMED,AU199697_14U,Western Australia
-,,,HAROLD,AU199697_15U,Queensland / Coral Sea
-,,,NUTE,AU199798_01U,Queensland / Coral Sea
-,,,SID,AU199798_02U,Northern Territory
-,,,SELWYN,AU199798_03U,Western Australia
-,,,KATRINA,AU199798_04U,Queensland / Coral Sea
-,,,TIFFANY,AU199798_05U,Western Australia
-,,,LES,AU199798_06U,Northern Territory
-,,,VICTOR,AU199798_07U,Western Australia
-,,,MAY,AU199798_08U,Queensland / Coral Sea
-,,,NATHAN,AU199798_09U,Queensland / Coral Sea
-,,,ZELIA,AU199899_01U,Western Australia
-,,,ALISON,AU199899_02U,Western Australia
-,,,THELMA,AU199899_03U,Western Australia
-,,,BILLY,AU199899_04U,Western Australia
-,,,CATHY,AU199899_05U,Western Australia
-,,,OLINDA,AU199899_06U,Queensland / Coral Sea
-,,,DAMIEN,AU199899_07U,Western Australia
-,,,PETE,AU199899_08U,Queensland / Coral Sea
-,,,RONA,AU199899_09U,Queensland / Coral Sea
-,,,VANCE,AU199899_10U,Western Australia
-,,,ELAINE,AU199899_11U,Western Australia
-,,,FREDERIC,AU199899_12U,Western Australia
-,,,GWENDA,AU199899_13U,Western Australia
-,,,HAMISH,AU199899_14U,Western Australia
-,,,ILSA,AU199900_01U,Western Australia
-,,,JOHN,AU199900_02U,Western Australia
-,,,KIRRILY,AU199900_03U,Western Australia
-,,,LEON,AU199900_04U,Western Australia
-,,,MARCIA,AU199900_05U,Western Australia
-,,,STEVE,AU199900_06U,Western Australia
-,,,NORMAN,AU199900_07U,Western Australia
-,,,OLGA,AU199900_08U,Western Australia
-,,,TESSI,AU199900_09U,Queensland / Coral Sea
-,,,VAUGHAN,AU199900_10U,Queensland / Coral Sea
-,,,PAUL,AU199900_11U,Western Australia
-,,,ROSITA,AU199900_12U,Western Australia
-,,,HUDAH,AU199900_13U,Western Australia
-,,,SAM,AU200001_01U,Western Australia
-,,,TERRI,AU200001_02U,Western Australia
-,,,WINSOME,AU200001_03U,Northern Territory
-,,,VINCENT,AU200001_04U,Western Australia
-,,,WYLVA,AU200001_05U,Northern Territory
-,,,ABIGAIL,AU200001_06U,Northern Territory
-,,,WALTER,AU200001_07U,Western Australia
-,,,ALISTAIR,AU200001_08U,Western Australia
-,,,unnamed,AU200001_09U,Northern Territory
-,,,ALEX,AU200102_01U,Western Australia
-,,,BESSI,AU200102_02U,Western Australia
-,,,BERNIE,AU200102_03U,Queensland / Coral Sea
-,,,CHRIS,AU200102_04U,Western Australia
-,,,CLAUDIA,AU200102_05U,Queensland / Coral Sea
-,,,DES,AU200102_06U,Queensland / Coral Sea
-,,,DIANNE,AU200102_07U,Western Australia
-,,,BONNIE,AU200102_08U,Western Australia
-,,,ERROL,AU200102_09U,Western Australia
-,,,UPIA,AU200102_10U,Queensland / Coral Sea
-,,,noname,AU200102_11U,Northern Territory
-,,,noname,AU200102_12U,Northern Territory
-,,,UNNAMED,AU200203_01U,Northern Territory
-,,,FIONA,AU200203_02U,Western Australia
-,,,GRAHAM,AU200203_03U,Western Australia
-,,,HARRIET,AU200203_04U,Western Australia
-,,,ERICA,AU200203_05U,Queensland / Coral Sea
-,,,CRAIG,AU200203_06U,Northern Territory
-,,,INIGO,AU200203_07U,Western Australia
-,,,EPI,AU200203_09U,Queensland / Coral Sea
-,,,Beni,AU200203_10U,Queensland / Coral Sea
-,,,JANA,AU200304_01U,Western Australia
-,,,DEBBIE,AU200304_02U,Northern Territory
-,,,LINDA,AU200304_03U,Western Australia
-,,,FRITZ,AU200304_04U,Northern Territory
-,,,MONTY,AU200304_05U,Western Australia
-,,,EVAN,AU200304_06U,Northern Territory
-,,,NICKY,AU200304_07U,Western Australia
-,,,FAY,AU200304_08U,Western Australia
-,,,GRACE,AU200304_09U,Queensland / Coral Sea
-,,,OSCAR,AU200304_11U,Western Australia
-,,,PHOEBE,AU200405_01U,Western Australia
-,,,RAYMOND,AU200405_02U,Northern Territory
-,,,SALLY,AU200405_03U,Western Australia
-,,,TIM,AU200405_04U,Western Australia
-,,,HARVEY,AU200405_05U,Queensland / Coral Sea
-,,,VIVIENNE,AU200405_06U,Western Australia
-,,,INGRID,AU200405_07U,Northern Territory
-,,,WILLY,AU200405_08U,Western Australia
-,,,ADELINE,AU200405_09U,Western Australia
-,,,KERRY,AU200405_10U,Queensland / Coral Sea
-,,,UNNAMED,AU200405_11U,Queensland / Coral Sea
-,,,BERTIE,AU200506_01U,Western Australia
-,,,CLARE,AU200506_05U,Western Australia
-,,,DARYL,AU200506_06U,Western Australia
-,,,JIM,AU200506_08U,Queensland / Coral Sea
-,,,KATE,AU200506_10U,Queensland / Coral Sea
-,,,EMMA,AU200506_11U,Western Australia
-,,,unnamed,AU200506_12U,Western Australia
-,,,GLENDA,AU200506_14U,Western Australia
-,,,LARRY,AU200506_15U,Queensland / Coral Sea
-,,,FLOYD,AU200506_16U,Western Australia
-,,,WATI,AU200506_17U,Queensland / Coral Sea
-,,,HUBERT,AU200506_20U,Western Australia
-,,,MONICA,AU200506_22U,Queensland / Coral Sea
-,,,Isobel,AU200607_03U,Western Australia
-,,,NELSON,AU200607_05U,Queensland / Coral Sea
-,,,GEORGE,AU200607_11U,Western Australia
-,,,JACOB,AU200607_12U,Western Australia
-,,,KARA,AU200607_13U,Western Australia
-,,,PIERRE,AU200607_16U,Queensland / Coral Sea
-,,,noname,AU200708_01U,Western Australia
-,,,Lee,AU200708_02U,Western Australia
-,,,Guba,AU200708_03U,Queensland / Coral Sea
-,,,Melanie,AU200708_06U,Western Australia
-,,,Helen,AU200708_08U,Northern Territory
-,,,noname,AU200708_09U,Western Australia
-,,,Nicholas,AU200708_11U,Western Australia
-,,,Ophelia,AU200708_15U,Western Australia
-,,,Pancho,AU200708_20U,Western Australia
-,,,Rosie,AU200708_22U,Western Australia
-,,,Durga,AU200708_23U,Western Australia
-,,,Anika,AU200809_02U,Western Australia
-,,,Billy,AU200809_03U,Western Australia
-,,,noname,AU200809_04U,Northern Territory
-,,,Charlotte,AU200809_06U,Queensland / Coral Sea
-,,,Dominic,AU200809_08U,Western Australia
-,,,Ellie,AU200809_09U,Queensland / Coral Sea
-,,,Freddy,AU200809_10U,Western Australia
-,,,Gabrielle,AU200809_16U,Western Australia
-,,,Hamish,AU200809_17U,Queensland / Coral Sea
-,,,Ilsa,AU200809_18U,Western Australia
-,,,Jasper,AU200809_20U,Queensland / Coral Sea
-,,,Kirrily,AU200809_23U,Northern Territory
-,,,Laurence,AU200910_01U,Western Australia
-,,,Neville,AU200910_05U,Queensland / Coral Sea
-,,,Magda,AU200910_06U,Western Australia
-,,,Olga,AU200910_07U,Queensland / Coral Sea
-,,,Ului,AU200910_09U,Queensland / Coral Sea
-,,,Paul,AU200910_11U,Northern Territory
-,,,Robyn,AU200910_12U,Western Australia
-,,,Sean,AU200910_13U,Western Australia
-,,,Anggrek,AU201011_01U,Western Australia
-,,,Abele,AU201011_02U,Western Australia
-,,,noname,AU201011_03U,Western Australia
-,,,Tasha,AU201011_05U,Queensland / Coral Sea
-,,,noname,AU201011_06U,Western Australia
-,,,Vince,AU201011_09U,Western Australia
-,,,Zelia,AU201011_10U,Queensland / Coral Sea
-,,,Anthony,AU201011_11U,Queensland / Coral Sea
-,,,Bianca,AU201011_12U,Western Australia
-,,,Yasi,AU201011_14U,Queensland / Coral Sea
-,,,Dianne,AU201011_16U,Western Australia
-,,,Carlos,AU201011_17U,Western Australia
-,,,noname,AU201011_25U,Western Australia
-,,,Errol,AU201011_29U,Western Australia
-,,,Alenga,AU201112_01U,Western Australia
-,,,unnamed,AU201112_02U,Queensland / Coral Sea
-,,,Grant,AU201112_04U,Northern Territory
-,,,Heidi,AU201112_07U,Western Australia
-,,,Iggy,AU201112_11U,Western Australia
-,,,Jasmine,AU201112_12U,Queensland / Coral Sea
-,,,Koji,AU201112_15U,Western Australia
-,,,Lua,AU201112_16U,Western Australia
-,,,noname,AU201112_17U,Northern Territory
-,,,noname,AU201112_21U,Queensland / Coral Sea
-,,,Freda,AU201213_03U,Queensland / Coral Sea
-,,,Mitchell,AU201213_04U,Western Australia
-,,,Narelle,AU201213_05U,Western Australia
-,,,Oswald,AU201213_07U,Queensland / Coral Sea
-,,,Peta,AU201213_08U,Western Australia
-,,,Rusty,AU201213_10U,Western Australia
-,,,noname,AU201213_11U,Western Australia
-,,,Sandra,AU201213_13U,Queensland / Coral Sea
-,,,Tim,AU201213_14U,Queensland / Coral Sea
-,,,Victoria,AU201213_17U,Western Australia
-,,,Zane,AU201213_18U,Queensland / Coral Sea
-,,,Alessia,AU201314_01U,Northern Territory
-,,,Bruce,AU201314_03U,Western Australia
-,,,Christine,AU201314_04U,Western Australia
-,,,Dylan,AU201314_07U,Queensland / Coral Sea
-,,,Fletcher,AU201314_08U,Northern Territory
-,,,noname,AU201314_09U,Western Australia
-,,,Edna,AU201314_10U,Queensland / Coral Sea
-,,,Hadi,AU201314_13U,Queensland / Coral Sea
-,,,Gillian,AU201314_14U,Western Australia
-,,,Ita,AU201314_15U,Queensland / Coral Sea
-,,,Jack,AU201314_16U,Western Australia
-,,,Bakung,AU201415_02U,Western Australia
-,,,Kate,AU201415_04U,Western Australia
-,,,Lam,AU201415_13U,Northern Territory
-,,,Marcia,AU201415_14U,Queensland / Coral Sea
-,,,Olwyn,AU201415_16U,Western Australia
-,,,Nathan,AU201415_17U,Queensland / Coral Sea
-,,,Ikola,AU201415_19U,Western Australia
-,,,Quang,AU201415_21U,Western Australia
-,,,Raquel,AU201415_24U,Queensland / Coral Sea
-,,,noname,AU201516_05U,Northern Territory
-,,,Stan,AU201516_08U,Western Australia
-,,,Uriah,AU201516_09U,Western Australia
-,,,Tatiana,AU201516_10U,Queensland / Coral Sea
-,,,noname,AU201516_14U,Queensland / Coral Sea
-,,,noname,AU201617_06U,Western Australia
-,,,Yvette,AU201617_07U,Western Australia
-,,,noname,AU201617_14U,Western Australia
-,,,Alfred,AU201617_19U,Northern Territory
-,,,Blanche,AU201617_20U,Northern Territory
-,,,Unnamed,AU201617_22U,Western Australia
-,,,Caleb,AU201617_23U,Western Australia
-,,,Debbie,AU201617_24U,Queensland / Coral Sea
-,,,Ernie,AU201617_26U,Western Australia
-,,,noname,AU201617_27U,Western Australia
-,,,Frances,AU201617_29U,Northern Territory
-,,,Greg,AU201617_30U,Western Australia
-,,,Cempaka,AU201718_02U,Western Australia
-,,,Dahlia,AU201718_03U,Western Australia
-,,,Hilda,AU201718_06U,Western Australia
-,,,Irving,AU201718_08U,Western Australia
-,,,Joyce,AU201718_09U,Western Australia
-,,,Kelvin,AU201718_17U,Western Australia
-,,,Marcus,AU201718_20U,Western Australia
-,,,Linda,AU201718_21U,Queensland / Coral Sea
-,,,Nora,AU201718_22U,Queensland / Coral Sea
-,,,Iris,AU201718_24U,Queensland / Coral Sea
-,,,Owen,AU201819_04U,Queensland / Coral Sea
-,,,Kenanga,AU201819_05U,Western Australia
-,,,Penny,AU201819_07U,Queensland / Coral Sea
-,,,noname,AU201819_11U,Western Australia
-,,,Riley,AU201819_12U,Western Australia
-,,,Oma,AU201819_14U,Queensland / Coral Sea
-,,,Savannah,AU201819_17U,Western Australia
-,,,Veronica,AU201819_19U,Western Australia
-,,,Trevor,AU201819_20U,Queensland / Coral Sea
-,,,Wallace,AU201819_21U,Western Australia
-,,,Lili,AU201819_25U,Western Australia
-,,,Ann,AU201819_26U,Queensland / Coral Sea
-,,,Blake,AU201920_02U,Western Australia
-,,,Claudia,AU201920_03U,Western Australia
-,,,Damien,AU201920_05U,Western Australia
-,,,Uesi,AU201920_06U,Queensland / Coral Sea
-,,,Esther,AU201920_07U,Northern Territory
-,,,Ferdinand,AU201920_08U,Western Australia
-,,,noname,AU201920_09U,Western Australia
-,,,Gretel,AU201920_10U,Queensland / Coral Sea
-,,,noname,AU201920_11U,Queensland / Coral Sea
-,,,Harold,AU201920_12U,Western Australia
-,,,Mangga,AU201920_17U,Western Australia
-,,,noname,AU202021_02U,Western Australia
-,,,Imogen,AU202021_05U,Queensland / Coral Sea
-,,,noname,AU202021_06U,Western Australia
-,,,Joshua,AU202021_07U,Western Australia
-,,,noname,AU202021_08U,Western Australia
-,,,Kimi,AU202021_09U,Queensland / Coral Sea
-,,,noname,AU202021_10U,Western Australia
-,,,Lucas,AU202021_11U,Queensland / Coral Sea
-,,,noname,AU202021_12U,Western Australia
-,,,Marian,AU202021_15U,Western Australia
-,,,Niran,AU202021_17U,Queensland / Coral Sea
-,,,noname,AU202021_21U,Western Australia
-,,,Seroja,AU202021_22U,Western Australia
-,,,Odette,AU202021_23U,Western Australia
-,,,noname,AU202021_24U,Western Australia
-,,,Paddy,AU202122_02U,Western Australia
-,,,Teratai,AU202122_05U,Western Australia
-,,,Ruby,AU202122_07U,Queensland / Coral Sea
-,,,Seth,AU202122_08U,Queensland / Coral Sea
-,,,Tiffany,AU202122_10U,Northern Territory
-,,,noname,AU202122_16U,Queensland / Coral Sea
-,,,Dovi,AU202122_18U,Queensland / Coral Sea
-,,,Vernon,AU202122_22U,Western Australia
-,,,Anika,AU202122_23U,Western Australia
-,,,noname,AU202122_25U,Western Australia
-,,,Billy,AU202122_27U,Western Australia
-,,,Charlotte,AU202122_28U,Western Australia
-,,,noname,AU202122_30U,Western Australia
-,,,noname,AU202122_34U,Western Australia
-,,,Karim,AU202122_36U,Western Australia
-,,,noname,AU202122_37U,Western Australia
-,,,noname,AU202223_01U,Western Australia
-,,,noname,AU202223_02U,Western Australia
-,,,Darian,AU202223_05U,Western Australia
-,,,Ellie,AU202223_06U,Western Australia
-,,,noname,AU202223_07U,Queensland / Coral Sea
-,,,Irene,AU202223_08U,Queensland / Coral Sea
-,,,Dingani,AU202223_11U,Western Australia
-,,,Freddy,AU202223_13U,Western Australia
-,,,Gabrielle,AU202223_14U,Queensland / Coral Sea
-,,,noname,AU202223_16U,Northern Territory
-,,,Kevin,AU202223_18U,Queensland / Coral Sea
-,,,Herman,AU202223_21U,Western Australia
-,,,Ilsa,AU202223_23U,Western Australia
-,,,Jasper,AU202324_02U,Queensland / Coral Sea
-,,,Anggrek,AU202324_04U,Western Australia
-,,,Kirrily,AU202324_05U,Queensland / Coral Sea
-,,,noname,AU202324_06U,Queensland / Coral Sea
-,,,Lincoln,AU202324_07U,Western Australia
-,,,Neville,AU202324_08U,Western Australia
-,,,Megan,AU202324_09U,Northern Territory
-,,,Olga,AU202324_11U,Western Australia
-,,,Paul,AU202324_13U,Queensland / Coral Sea
-,,,Robyn,AU202425_01U,Western Australia
-,,,noname,AU202425_07U,Western Australia
-,,,noname,AU202425_09U,Western Australia
-,,,Sean,AU202425_11U,Western Australia
-,,,Taliah,AU202425_14U,Western Australia
-,,,Vince,AU202425_15U,Western Australia
-,,,Zelia,AU202425_18U,Western Australia
-,,,Bianca,AU202425_21U,Western Australia
-,,,Alfred,AU202425_22U,Queensland / Coral Sea
-,,,noname,AU202425_25U,Western Australia
-,,,Courtney,AU202425_27U,Western Australia
-,,,Dianne,AU202425_28U,Western Australia
-,,,Errol,AU202425_29U,Western Australia
-,,,noname,AU202425_30U,Northern Territory
-,,,noname,AU202425_33U,Northern Territory
-,,,Fina,AU202526_02U,Northern Territory
-,,,Grant,AU202526_03U,Western Australia
-,,,Bakung,AU202526_05U,Western Australia
-,,,noname,AU202526_07U,Northern Territory
-,,,Hayley,AU202526_08U,Western Australia
-,,,Iggy,AU202526_10U,Western Australia
-,,,Jenna,AU202526_11U,Western Australia
-,,,Koji,AU202526_12U,Queensland / Coral Sea
-,,,Luana,AU202526_16U,Western Australia
-,,,Mitchell,AU202526_21U,Western Australia
-,,,noname,AU202526_28U,Western Australia
-,,,noname,AU202526_29U,Queensland / Coral Sea
-,,,noname,AU202526_30U,Western Australia
-,,,Narelle,AU202526_34U,Northern Territory
-,,,Maila,AU202526_37U,Queensland / Coral Sea
+,NAME,DISTURBANCE_ID,Region_ID
+,BESSIE,AU196364_02U,Western Australia,
+,AUDREY,AU196364_03U,Queensland / Coral Sea,
+,BERTHE,AU196364_04U,Queensland / Coral Sea,
+,DORA,AU196364_05U,Queensland / Coral Sea,
+,EVA,AU196364_06U,Western Australia,
+,CARMEN,AU196364_07U,Northern Territory,
+,HAZEL,AU196364_08U,Western Australia,
+,GERTIE,AU196364_09U,Queensland / Coral Sea,
+,KATIE,AU196364_10U,Western Australia,
+,HENRIETTA,AU196364_11U,Queensland / Coral Sea,
+,RITA,AU196465_01U,Western Australia,
+,FLORA,AU196465_02U,Northern Territory,
+,UNA,AU196465_04U,Western Australia,
+,UNNAMED,AU196465_05U,Queensland / Coral Sea,
+,JUDY,AU196465_07U,Queensland / Coral Sea,
+,MARIE,AU196465_09U,Northern Territory,
+,DOLLY,AU196465_10U,Western Australia,
+,JOAN,AU196465_12U,Western Australia,
+,MAVIS,AU196465_13U,Western Australia,
+,RUTH,AU196465_14U,Western Australia,
+,AMANDA,AU196566_02U,Northern Territory
+,CAROL-DAISY,AU196566_04U,Western Australia
+,JOY,AU196566_07U,Western Australia
+,LISA,AU196566_08U,Western Australia
+,BETTY,AU196566_10U,Northern Territory
+,CONNIE,AU196566_11U,Queensland / Coral Sea
+,MARTHA,AU196566_12U,Western Australia
+,NANCY,AU196566_13U,Western Australia
+,NELLIE,AU196566_14U,Western Australia
+,SANDRA,AU196566_15U,Western Australia
+,SHIRLEY,AU196566_16U,Western Australia
+,ANGELA,AU196667_01U,Queensland / Coral Sea
+,DELILAH,AU196667_04U,Western Australia
+,EDITH,AU196667_05U,Western Australia
+,ELSIE,AU196667_06U,Western Australia
+,DINAH,AU196667_07U,Queensland / Coral Sea
+,BARBARA,AU196667_08U,Queensland / Coral Sea
+,GWEN,AU196667_09U,Western Australia
+,ELAINE,AU196667_10U,Queensland / Coral Sea
+,CYNTHIA,AU196667_11U,Northern Territory
+,DULCIE,AU196667_12U,Queensland / Coral Sea
+,GLENDA,AU196667_13U,Queensland / Coral Sea
+,LAURA,AU196667_14U,Western Australia
+,ANNIE,AU196768_01U,Queensland / Coral Sea
+,UNNAMED,AU196768_02U,Queensland / Coral Sea
+,UNNAMED,AU196768_03U,Queensland / Coral Sea
+,BETSY,AU196768_05U,Western Australia
+,BRENDA,AU196768_06U,Queensland / Coral Sea
+,BERTHA,AU196768_07U,Western Australia
+,DOREEN,AU196768_08U,Western Australia
+,DIXIE,AU196768_10U,Queensland / Coral Sea
+,UNNAMED,AU196768_11U,Northern Territory
+,ELLA,AU196768_12U,Western Australia
+,UNNAMED,AU196768_13U,Queensland / Coral Sea
+,GINA,AU196768_14U,Western Australia
+,BONNIE,AU196768_15U,Northern Territory
+,UNNAMED,AU196768_17U,Queensland / Coral Sea
+,GISELE,AU196768_18U,Queensland / Coral Sea
+,ADELE,AU196869_01U,Queensland / Coral Sea
+,AMBER,AU196869_03U,Western Australia
+,BEATIE,AU196869_04U,Western Australia
+,CHERI,AU196869_05U,Western Australia
+,BRIDGET,AU196869_07U,Queensland / Coral Sea
+,COLLEEN,AU196869_08U,Queensland / Coral Sea
+,GLADYS,AU196869_10U,Western Australia
+,IRENE,AU196869_11U,Queensland / Coral Sea
+,AUDREY,AU196869_12U,Northern Territory
+,Leonie,AU196869_14,Western Australia
+,LEONIE,AU196869_14U,Western Australia
+,UNNAMED,AU196869_15U,Queensland / Coral Sea
+,UNNAMED,AU196869_16U,Queensland / Coral Sea
+,ESTHER,AU196869_17U,Queensland / Coral Sea
+,UNNAMED,AU196970_01U,Queensland / Coral Sea
+,ADA,AU196970_02U,Queensland / Coral Sea
+,GLYNIS,AU196970_03U,Western Australia
+,INGRID,AU196970_04U,Western Australia
+,DAWN,AU196970_05U,Queensland / Coral Sea
+,FLORENCE,AU196970_06U,Queensland / Coral Sea
+,UNNAMED,AU196970_07U,Queensland / Coral Sea
+,CINDY,AU196970_08U,Northern Territory
+,ISA,AU196970_09U,Queensland / Coral Sea
+,LULU,AU196970_10U,Western Australia
+,DIANE,AU196970_11U,Western Australia
+,JUDY,AU196970_12U,Western Australia
+,KATHY,AU196970_13U,Western Australia
+,ANDREA,AU197071_01U,Western Australia
+,CARMEN,AU197071_02U,Western Australia
+,BEVERLEY-EVA,AU197071_03U,Western Australia
+,JANET,AU197071_05U,Western Australia
+,LORIS,AU197071_06U,Western Australia
+,MYRTLE,AU197071_07U,Western Australia
+,POLLY,AU197071_08U,Western Australia
+,RITA,AU197071_09U,Western Australia
+,SHEILA,AU197071_10U,Western Australia
+,AGGIE,AU197071_11U,Northern Territory
+,DORA,AU197071_12U,Queensland / Coral Sea
+,GERTIE,AU197071_13U,Queensland / Coral Sea
+,IDA,AU197071_15U,Queensland / Coral Sea
+,FIONA,AU197071_16U,Queensland / Coral Sea
+,YVONNE,AU197071_17U,Western Australia
+,MAGGIE-MURIEL,AU197071_18U,Western Australia
+,LENA,AU197071_19U,Queensland / Coral Sea
+,MAVIS,AU197071_20U,Western Australia
+,KITTY,AU197172_02U,Northern Territory
+,SALLY,AU197172_04U,Western Australia
+,ALTHEA,AU197172_05U,Queensland / Coral Sea
+,BRONWYN,AU197172_06U,Queensland / Coral Sea
+,CARLOTTA,AU197172_07U,Queensland / Coral Sea
+,WENDY,AU197172_08U,Queensland / Coral Sea
+,DAISY,AU197172_09U,Queensland / Coral Sea
+,TESSIE,AU197172_10U,Western Australia
+,VICKY,AU197172_11U,Western Australia
+,ANGELA,AU197172_12U,Western Australia
+,BELINDA,AU197172_13U,Western Australia
+,EMILY,AU197172_15U,Queensland / Coral Sea
+,CAROL,AU197172_16U,Western Australia
+,FAITH,AU197172_17U,Queensland / Coral Sea
+,GAIL,AU197172_18U,Queensland / Coral Sea
+,HANNAH,AU197172_19U,Queensland / Coral Sea
+,IDA,AU197172_20U,Queensland / Coral Sea
+,JEAN,AU197273_02U,Western Australia
+,KERRY,AU197273_03U,Western Australia
+,ADELINE,AU197273_05U,Northern Territory
+,MAUD,AU197273_06U,Western Australia
+,KIRSTY,AU197273_07U,Queensland / Coral Sea
+,LEAH,AU197273_08U,Western Australia
+,MADGE,AU197273_09U,Western Australia
+,NELLIE,AU197273_10U,Western Australia
+,BELLA,AU197273_11U,Northern Territory
+,PAULA,AU197273_12U,Western Australia
+,MARCELLE,AU197273_14U,Western Australia
+,UNNAMED,AU197273_15U,Western Australia
+,INES,AU197374_01U,Western Australia
+,ANNIE,AU197374_02U,Western Australia
+,BERYL,AU197374_03U,Western Australia
+,NATALIE,AU197374_04U,Queensland / Coral Sea
+,CECILY,AU197374_05U,Western Australia
+,UNA,AU197374_06U,Queensland / Coral Sea
+,DEIDRE,AU197374_07U,Western Australia
+,ERICA,AU197374_08U,Western Australia
+,FIONA-GWENDA,AU197374_09U,Western Australia
+,VERA,AU197374_10U,Queensland / Coral Sea
+,WANDA,AU197374_11U,Queensland / Coral Sea
+,PAM,AU197374_12U,Queensland / Coral Sea
+,YVONNE,AU197374_13U,Queensland / Coral Sea
+,HELEN,AU197374_14U,Western Australia
+,ZOE,AU197374_15U,Queensland / Coral Sea
+,ISOBEL,AU197374_16U,Western Australia
+,JESSIE,AU197374_17U,Western Australia
+,JENNY,AU197374_18U,Western Australia
+,ALICE,AU197374_19U,Queensland / Coral Sea
+,MARCIA,AU197475_01U,Western Australia
+,NORAH,AU197475_02U,Western Australia
+,PENNY,AU197475_03U,Western Australia
+,SELMA,AU197475_04U,Western Australia
+,TRACY,AU197475_05U,Northern Territory
+,FLORA,AU197475_06U,Queensland / Coral Sea
+,ROBYN,AU197475_07U,Western Australia
+,GLORIA,AU197475_08U,Queensland / Coral Sea
+,SHIRLEY,AU197475_09U,Western Australia
+,TRIXIE,AU197475_10U,Western Australia
+,WILMA,AU197475_12U,Northern Territory
+,VIDA,AU197475_13U,Western Australia
+,BEVERLEY,AU197475_14U,Western Australia
+,AMELIA,AU197475_15U,Northern Territory
+,CLARA,AU197475_16U,Western Australia
+,DENISE,AU197475_17U,Western Australia
+,RAY,AU197576_01U,Western Australia
+,JOAN,AU197576_02U,Western Australia
+,KIM,AU197576_03U,Northern Territory
+,SUE,AU197576_04U,Western Australia
+,DAVID,AU197576_06U,Queensland / Coral Sea
+,VANESSA,AU197576_07U,Western Australia
+,ALAN,AU197576_08U,Queensland / Coral Sea
+,BETH,AU197576_09U,Queensland / Coral Sea
+,WALLY,AU197576_10U,Western Australia
+,COLIN,AU197576_11U,Queensland / Coral Sea
+,ALICE,AU197576_12U,Western Australia
+,DAWN,AU197576_13U,Queensland / Coral Sea
+,WATOREA,AU197576_15U,Queensland / Coral Sea
+,CAROL,AU197576_16U,Western Australia
+,HOPE,AU197576_17U,NSW - North Rivers
+,LINDA,AU197576_18U,Western Australia
+,HARRY,AU197677_01U,Western Australia
+,TED,AU197677_02U,Queensland / Coral Sea
+,IRENE,AU197677_03U,Western Australia
+,JUNE,AU197677_04U,Queensland / Coral Sea
+,KEITH,AU197677_05U,Queensland / Coral Sea
+,LILY,AU197677_06U,Queensland / Coral Sea
+,MILES,AU197677_07U,Queensland / Coral Sea
+,NANCY,AU197677_08U,Queensland / Coral Sea
+,JACK,AU197677_09U,Western Australia
+,KAREN,AU197677_10U,Western Australia
+,OTTO,AU197677_11U,Queensland / Coral Sea
+,LEO,AU197677_12U,Western Australia
+,VERNA,AU197677_13U,Northern Territory
+,TOM,AU197778_01U,Queensland / Coral Sea
+,SAM,AU197778_02U,Western Australia
+,TRUDY,AU197778_03U,Western Australia
+,VERN,AU197778_04U,Western Australia
+,GWEN,AU197778_05U,Queensland / Coral Sea
+,WINNIE,AU197778_06U,Western Australia
+,ALBY,AU197778_07U,Western Australia
+,BRENDA,AU197778_08U,Western Australia
+,HAL,AU197778_09U,Queensland / Coral Sea
+,PETER,AU197879_01U,Queensland / Coral Sea
+,GRETA,AU197879_02U,Queensland / Coral Sea
+,GORDON,AU197879_03U,Queensland / Coral Sea
+,ROSA,AU197879_04U,Northern Territory
+,KERRY,AU197879_05U,Queensland / Coral Sea
+,HAZEL,AU197879_06U,Western Australia
+,IVAN,AU197879_07U,Western Australia
+,STAN,AU197879_08U,Queensland / Coral Sea
+,IDYLLE,AU197879_09U,Western Australia
+,JANE,AU197879_10U,Western Australia
+,KEVIN,AU197879_11U,Western Australia
+,VIOLA,AU197980_02U,Western Australia
+,WILF,AU197980_03U,Western Australia
+,PAUL,AU197980_04U,Queensland / Coral Sea
+,AMY,AU197980_05U,Western Australia
+,BRIAN,AU197980_06U,Western Australia
+,CLARA,AU197980_07U,Western Australia
+,DEAN,AU197980_08U,Western Australia
+,RUTH,AU197980_09U,Queensland / Coral Sea
+,ENID,AU197980_10U,Western Australia
+,FRED,AU197980_11U,Western Australia
+,SIMON,AU197980_12U,Queensland / Coral Sea
+,SINA,AU197980_13U,Queensland / Coral Sea
+,DORIS-GLORIA,AU197980_14U,Western Australia
+,UNNAMED,AU197980_15U,Northern Territory
+,ALICE,AU198081_01U,Western Australia
+,CAROL,AU198081_03U,Western Australia
+,DAN,AU198081_04U,Western Australia
+,EDNA,AU198081_05U,Western Australia
+,FELIX,AU198081_06U,Western Australia
+,MABEL,AU198081_07U,Western Australia
+,EDDIE,AU198081_08U,Queensland / Coral Sea
+,CLIFF,AU198081_09U,Queensland / Coral Sea
+,NEIL,AU198081_10U,Western Australia
+,FREDA,AU198081_11U,Queensland / Coral Sea
+,MAX,AU198081_12U,Western Australia
+,OLGA,AU198081_13U,Western Australia
+,PADDY,AU198081_14U,Western Australia
+,AMELIA,AU198182_03U,Northern Territory
+,UNNAMED,AU198182_04U,Northern Territory
+,CHRIS,AU198182_05U,Western Australia
+,BRUNO,AU198182_06U,Western Australia
+,DAPHNE-FIFI,AU198182_07U,Western Australia
+,ERROL,AU198182_08U,Western Australia
+,ABIGAIL,AU198182_09U,Queensland / Coral Sea
+,GRAHAM,AU198182_10U,Western Australia
+,CORAL,AU198182_11U,Northern Territory
+,HARRIET,AU198182_12U,Western Australia
+,IAN,AU198182_13U,Western Australia
+,BERNIE,AU198182_14U,Queensland / Coral Sea
+,DOMINIC,AU198182_15U,Queensland / Coral Sea
+,CLAUDIA,AU198182_17U,Queensland / Coral Sea
+,JANE,AU198283_01U,Western Australia
+,DES,AU198283_02U,Queensland / Coral Sea
+,ELINOR,AU198283_03U,Queensland / Coral Sea
+,KEN,AU198283_04U,Western Australia
+,LENA,AU198283_05U,Western Australia
+,NAOMI,AU198283_06U,Western Australia
+,MONTY,AU198283_07U,Western Australia
+,OSCAR,AU198384_01U,Western Australia
+,PEARL,AU198384_02U,Western Australia
+,QUENTON,AU198384_03U,Western Australia
+,FRITZ,AU198384_04U,Queensland / Coral Sea
+,ESTHER,AU198384_05U,Western Australia
+,UNNAMED,AU198384_06U,Western Australia
+,TIM,AU198384_08U,Western Australia
+,GRACE,AU198384_09U,Queensland / Coral Sea
+,VIVIENNE,AU198384_10U,Western Australia
+,WILLY,AU198384_11U,Western Australia
+,ANNETTE,AU198384_12U,Western Australia
+,HARVEY,AU198384_13U,Queensland / Coral Sea
+,BOBBY,AU198384_14U,Western Australia
+,INGRID,AU198384_15U,Queensland / Coral Sea
+,CHLOE,AU198384_16U,Western Australia
+,FERDINAND,AU198384_17U,Northern Territory
+,JIM,AU198384_18U,Queensland / Coral Sea
+,DARYL,AU198384_19U,Western Australia
+,KATHY,AU198384_21U,Queensland / Coral Sea
+,LANCE,AU198384_22U,Queensland / Coral Sea
+,EMMA,AU198485_01U,Western Australia
+,FRANK,AU198485_02U,Western Australia
+,MONICA,AU198485_03U,Queensland / Coral Sea
+,NIGEL,AU198485_04U,Queensland / Coral Sea
+,ODETTE,AU198485_05U,Queensland / Coral Sea
+,GERTIE,AU198485_06U,Western Australia
+,HUBERT,AU198485_07U,Western Australia
+,ISOBEL,AU198485_08U,Western Australia
+,JACOB,AU198485_09U,Western Australia
+,PIERRE,AU198485_10U,Queensland / Coral Sea
+,REBECCA,AU198485_11U,Queensland / Coral Sea
+,KIRSTY,AU198485_12U,Western Australia
+,LINDSAY,AU198485_13U,Western Australia
+,SANDY,AU198485_14U,Northern Territory
+,TANYA,AU198485_15U,Queensland / Coral Sea
+,MARGOT,AU198485_16U,Western Australia
+,GRETEL,AU198485_17U,Northern Territory
+,NICHOLAS,AU198586_01U,Western Australia
+,OPHELIA,AU198586_02U,Western Australia
+,PANCHO,AU198586_03U,Western Australia
+,HECTOR,AU198586_04U,Western Australia
+,VERNON,AU198586_05U,Queensland / Coral Sea
+,WINIFRED,AU198586_06U,Queensland / Coral Sea
+,RHONDA,AU198586_07U,Western Australia
+,SELWYN,AU198586_08U,Western Australia
+,TIFFANY,AU198586_09U,Western Australia
+,ALFRED,AU198586_10U,Queensland / Coral Sea
+,VICTOR,AU198586_11U,Western Australia
+,ALISON,AU198586_12U,Western Australia
+,MANU,AU198586_13U,Queensland / Coral Sea
+,BILLY-LILA,AU198586_14U,Western Australia
+,NAMU,AU198586_15U,Queensland / Coral Sea
+,CONNIE,AU198687_01U,Western Australia
+,IRMA,AU198687_02U,Northern Territory
+,DAMIEN,AU198687_03U,Western Australia
+,JASON,AU198687_04U,Queensland / Coral Sea
+,ELSIE,AU198687_05U,Western Australia
+,KAY,AU198687_06U,Western Australia
+,BLANCH,AU198687_07U,Queensland / Coral Sea
+,AGI,AU198788_01U,Queensland / Coral Sea
+,FREDERIC,AU198788_02U,Western Australia
+,GWENDA,AU198788_03U,Western Australia
+,CHARLIE,AU198788_04U,Queensland / Coral Sea
+,HERBIE,AU198788_05U,Western Australia
+,ILONA,AU198889_01U,Western Australia
+,DELILAH,AU198889_02U,Queensland / Coral Sea
+,JOHN,AU198889_03U,Western Australia
+,KIRRILY,AU198889_04U,Western Australia
+,LEON,AU198889_05U,Western Australia
+,HARRY,AU198889_06U,Queensland / Coral Sea
+,MARCIA,AU198889_07U,Western Australia
+,NED,AU198889_08U,Western Australia
+,AIVU,AU198889_09U,Queensland / Coral Sea
+,ORSON,AU198889_10U,Western Australia
+,MEENA,AU198889_11U,Queensland / Coral Sea
+,ERNIE,AU198889_12U,Queensland / Coral Sea
+,Barisaona,AU198889_13U,Western Australia
+,PEDRO,AU198990_01U,Western Australia
+,FELICITY,AU198990_02U,Queensland / Coral Sea
+,ROSITA,AU198990_03U,Western Australia
+,SAM,AU198990_04U,Western Australia
+,NANCY,AU198990_05U,Queensland / Coral Sea
+,GREG,AU198990_06U,Queensland / Coral Sea
+,VINCENT,AU198990_07U,Western Australia
+,WALTER,AU198990_08U,Western Australia
+,HILDA,AU198990_09U,Queensland / Coral Sea
+,IVOR,AU198990_10U,Queensland / Coral Sea
+,ALEX,AU198990_11U,Western Australia
+,BESSI,AU198990_12U,Western Australia
+,TINA,AU198990_13U,Western Australia
+,LAURENCE,AU199091_01U,Western Australia
+,JOY,AU199091_02U,Queensland / Coral Sea
+,CHRIS,AU199091_03U,Western Australia
+,DAPHNE,AU199091_04U,Western Australia
+,KELVIN,AU199091_05U,Queensland / Coral Sea
+,ELMA,AU199091_06U,Western Australia
+,ERROL,AU199091_07U,Western Australia
+,MARIAN,AU199091_08U,Western Australia
+,FIFI,AU199091_09U,Western Australia
+,LISA,AU199091_10U,Queensland / Coral Sea
+,GRAHAM,AU199192_01U,Western Australia
+,MARK,AU199192_02U,Queensland / Coral Sea
+,BETSY,AU199192_03U,Queensland / Coral Sea
+,DAMAN,AU199192_04U,Queensland / Coral Sea
+,HARRIET,AU199192_05U,Western Australia
+,IAN,AU199192_06U,Western Australia
+,ESAU,AU199192_07U,Queensland / Coral Sea
+,FRAN,AU199192_08U,Queensland / Coral Sea
+,NEVILLE,AU199192_09U,Western Australia
+,JANE,AU199192_10U,Western Australia
+,KEN,AU199293_01U,Western Australia
+,NINA,AU199293_02U,Queensland / Coral Sea
+,LENA,AU199293_03U,Western Australia
+,OLIVER,AU199293_04U,Queensland / Coral Sea
+,POLLY,AU199293_05U,Queensland / Coral Sea
+,ROGER,AU199293_06U,Queensland / Coral Sea
+,MONTY,AU199293_07U,Western Australia
+,ADEL,AU199293_08U,Queensland / Coral Sea
+,NAOMI,AU199394_01U,Western Australia
+,REWA,AU199394_02U,Queensland / Coral Sea
+,OSCAR,AU199394_03U,Western Australia
+,PEARL,AU199394_04U,Western Australia
+,QUENTON,AU199394_05U,Western Australia
+,SADIE,AU199394_06U,Queensland / Coral Sea
+,THEODORE,AU199394_07U,Queensland / Coral Sea
+,SHARON,AU199394_08U,Western Australia
+,TIM,AU199394_09U,Western Australia
+,VIVIENNE,AU199394_10U,Western Australia
+,WILLY,AU199394_11U,Western Australia
+,ANNETTE,AU199495_01U,Western Australia
+,BOBBY,AU199495_02U,Western Australia
+,VIOLET,AU199495_03U,Queensland / Coral Sea
+,WARREN,AU199495_04U,Queensland / Coral Sea
+,CHLOE,AU199495_05U,Western Australia
+,AGNES,AU199495_06U,Queensland / Coral Sea
+,DARYL,AU199596_01U,Western Australia
+,EMMA,AU199596_02U,Western Australia
+,FRANK,AU199596_03U,Western Australia
+,GERTIE,AU199596_04U,Northern Territory
+,BARRY,AU199596_05U,Queensland / Coral Sea
+,HUBERT,AU199596_06U,Western Australia
+,CELESTE,AU199596_07U,Queensland / Coral Sea
+,ISOBEL,AU199596_09U,Western Australia
+,JACOB,AU199596_10U,Western Australia
+,DENNIS,AU199596_11U,Queensland / Coral Sea
+,KIRSTY,AU199596_12U,Western Australia
+,ETHEL,AU199596_13U,Queensland / Coral Sea
+,OLIVIA,AU199596_14U,Western Australia
+,JENNA,AU199596_15U,Western Australia
+,LINDSAY,AU199697_01U,Western Australia
+,MELANIE,AU199697_02U,Western Australia
+,NICHOLAS,AU199697_03U,Western Australia
+,OPHELIA,AU199697_04U,Western Australia
+,FERGUS,AU199697_05U,Queensland / Coral Sea
+,PHIL,AU199697_06U,Western Australia
+,RACHEL,AU199697_07U,Western Australia
+,DRENA,AU199697_08U,Queensland / Coral Sea
+,PANCHO,AU199697_09U,Western Australia
+,GILLIAN,AU199697_10U,Queensland / Coral Sea
+,ITA,AU199697_11U,Queensland / Coral Sea
+,JUSTIN,AU199697_12U,Queensland / Coral Sea
+,RHONDA,AU199697_13U,Western Australia
+,UNNAMED,AU199697_14U,Western Australia
+,HAROLD,AU199697_15U,Queensland / Coral Sea
+,NUTE,AU199798_01U,Queensland / Coral Sea
+,SID,AU199798_02U,Northern Territory
+,SELWYN,AU199798_03U,Western Australia
+,KATRINA,AU199798_04U,Queensland / Coral Sea
+,TIFFANY,AU199798_05U,Western Australia
+,LES,AU199798_06U,Northern Territory
+,VICTOR,AU199798_07U,Western Australia
+,MAY,AU199798_08U,Queensland / Coral Sea
+,NATHAN,AU199798_09U,Queensland / Coral Sea
+,ZELIA,AU199899_01U,Western Australia
+,ALISON,AU199899_02U,Western Australia
+,THELMA,AU199899_03U,Western Australia
+,BILLY,AU199899_04U,Western Australia
+,CATHY,AU199899_05U,Western Australia
+,OLINDA,AU199899_06U,Queensland / Coral Sea
+,DAMIEN,AU199899_07U,Western Australia
+,PETE,AU199899_08U,Queensland / Coral Sea
+,RONA,AU199899_09U,Queensland / Coral Sea
+,VANCE,AU199899_10U,Western Australia
+,ELAINE,AU199899_11U,Western Australia
+,FREDERIC,AU199899_12U,Western Australia
+,GWENDA,AU199899_13U,Western Australia
+,HAMISH,AU199899_14U,Western Australia
+,ILSA,AU199900_01U,Western Australia
+,JOHN,AU199900_02U,Western Australia
+,KIRRILY,AU199900_03U,Western Australia
+,LEON,AU199900_04U,Western Australia
+,MARCIA,AU199900_05U,Western Australia
+,STEVE,AU199900_06U,Western Australia
+,NORMAN,AU199900_07U,Western Australia
+,OLGA,AU199900_08U,Western Australia
+,TESSI,AU199900_09U,Queensland / Coral Sea
+,VAUGHAN,AU199900_10U,Queensland / Coral Sea
+,PAUL,AU199900_11U,Western Australia
+,ROSITA,AU199900_12U,Western Australia
+,HUDAH,AU199900_13U,Western Australia
+,SAM,AU200001_01U,Western Australia
+,TERRI,AU200001_02U,Western Australia
+,WINSOME,AU200001_03U,Northern Territory
+,VINCENT,AU200001_04U,Western Australia
+,WYLVA,AU200001_05U,Northern Territory
+,ABIGAIL,AU200001_06U,Northern Territory
+,WALTER,AU200001_07U,Western Australia
+,ALISTAIR,AU200001_08U,Western Australia
+,unnamed,AU200001_09U,Northern Territory
+,ALEX,AU200102_01U,Western Australia
+,BESSI,AU200102_02U,Western Australia
+,BERNIE,AU200102_03U,Queensland / Coral Sea
+,CHRIS,AU200102_04U,Western Australia
+,CLAUDIA,AU200102_05U,Queensland / Coral Sea
+,DES,AU200102_06U,Queensland / Coral Sea
+,DIANNE,AU200102_07U,Western Australia
+,BONNIE,AU200102_08U,Western Australia
+,ERROL,AU200102_09U,Western Australia
+,UPIA,AU200102_10U,Queensland / Coral Sea
+,noname,AU200102_11U,Northern Territory
+,noname,AU200102_12U,Northern Territory
+,UNNAMED,AU200203_01U,Northern Territory
+,FIONA,AU200203_02U,Western Australia
+,GRAHAM,AU200203_03U,Western Australia
+,HARRIET,AU200203_04U,Western Australia
+,ERICA,AU200203_05U,Queensland / Coral Sea
+,CRAIG,AU200203_06U,Northern Territory
+,INIGO,AU200203_07U,Western Australia
+,EPI,AU200203_09U,Queensland / Coral Sea
+,Beni,AU200203_10U,Queensland / Coral Sea
+,JANA,AU200304_01U,Western Australia
+,DEBBIE,AU200304_02U,Northern Territory
+,LINDA,AU200304_03U,Western Australia
+,FRITZ,AU200304_04U,Northern Territory
+,MONTY,AU200304_05U,Western Australia
+,EVAN,AU200304_06U,Northern Territory
+,NICKY,AU200304_07U,Western Australia
+,FAY,AU200304_08U,Western Australia
+,GRACE,AU200304_09U,Queensland / Coral Sea
+,OSCAR,AU200304_11U,Western Australia
+,PHOEBE,AU200405_01U,Western Australia
+,RAYMOND,AU200405_02U,Northern Territory
+,SALLY,AU200405_03U,Western Australia
+,TIM,AU200405_04U,Western Australia
+,HARVEY,AU200405_05U,Queensland / Coral Sea
+,VIVIENNE,AU200405_06U,Western Australia
+,INGRID,AU200405_07U,Northern Territory
+,WILLY,AU200405_08U,Western Australia
+,ADELINE,AU200405_09U,Western Australia
+,KERRY,AU200405_10U,Queensland / Coral Sea
+,UNNAMED,AU200405_11U,Queensland / Coral Sea
+,BERTIE,AU200506_01U,Western Australia
+,CLARE,AU200506_05U,Western Australia
+,DARYL,AU200506_06U,Western Australia
+,JIM,AU200506_08U,Queensland / Coral Sea
+,KATE,AU200506_10U,Queensland / Coral Sea
+,EMMA,AU200506_11U,Western Australia
+,unnamed,AU200506_12U,Western Australia
+,GLENDA,AU200506_14U,Western Australia
+,LARRY,AU200506_15U,Queensland / Coral Sea
+,FLOYD,AU200506_16U,Western Australia
+,WATI,AU200506_17U,Queensland / Coral Sea
+,HUBERT,AU200506_20U,Western Australia
+,MONICA,AU200506_22U,Queensland / Coral Sea
+,Isobel,AU200607_03U,Western Australia
+,NELSON,AU200607_05U,Queensland / Coral Sea
+,GEORGE,AU200607_11U,Western Australia
+,JACOB,AU200607_12U,Western Australia
+,KARA,AU200607_13U,Western Australia
+,PIERRE,AU200607_16U,Queensland / Coral Sea
+,noname,AU200708_01U,Western Australia
+,Lee,AU200708_02U,Western Australia
+,Guba,AU200708_03U,Queensland / Coral Sea
+,Melanie,AU200708_06U,Western Australia
+,Helen,AU200708_08U,Northern Territory
+,noname,AU200708_09U,Western Australia
+,Nicholas,AU200708_11U,Western Australia
+,Ophelia,AU200708_15U,Western Australia
+,Pancho,AU200708_20U,Western Australia
+,Rosie,AU200708_22U,Western Australia
+,Durga,AU200708_23U,Western Australia
+,Anika,AU200809_02U,Western Australia
+,Billy,AU200809_03U,Western Australia
+,noname,AU200809_04U,Northern Territory
+,Charlotte,AU200809_06U,Queensland / Coral Sea
+,Dominic,AU200809_08U,Western Australia
+,Ellie,AU200809_09U,Queensland / Coral Sea
+,Freddy,AU200809_10U,Western Australia
+,Gabrielle,AU200809_16U,Western Australia
+,Hamish,AU200809_17U,Queensland / Coral Sea
+,Ilsa,AU200809_18U,Western Australia
+,Jasper,AU200809_20U,Queensland / Coral Sea
+,Kirrily,AU200809_23U,Northern Territory
+,Laurence,AU200910_01U,Western Australia
+,Neville,AU200910_05U,Queensland / Coral Sea
+,Magda,AU200910_06U,Western Australia
+,Olga,AU200910_07U,Queensland / Coral Sea
+,Ului,AU200910_09U,Queensland / Coral Sea
+,Paul,AU200910_11U,Northern Territory
+,Robyn,AU200910_12U,Western Australia
+,Sean,AU200910_13U,Western Australia
+,Anggrek,AU201011_01U,Western Australia
+,Abele,AU201011_02U,Western Australia
+,noname,AU201011_03U,Western Australia
+,Tasha,AU201011_05U,Queensland / Coral Sea
+,noname,AU201011_06U,Western Australia
+,Vince,AU201011_09U,Western Australia
+,Zelia,AU201011_10U,Queensland / Coral Sea
+,Anthony,AU201011_11U,Queensland / Coral Sea
+,Bianca,AU201011_12U,Western Australia
+,Yasi,AU201011_14U,Queensland / Coral Sea
+,Dianne,AU201011_16U,Western Australia
+,Carlos,AU201011_17U,Western Australia
+,noname,AU201011_25U,Western Australia
+,Errol,AU201011_29U,Western Australia
+,Alenga,AU201112_01U,Western Australia
+,unnamed,AU201112_02U,Queensland / Coral Sea
+,Grant,AU201112_04U,Northern Territory
+,Heidi,AU201112_07U,Western Australia
+,Iggy,AU201112_11U,Western Australia
+,Jasmine,AU201112_12U,Queensland / Coral Sea
+,Koji,AU201112_15U,Western Australia
+,Lua,AU201112_16U,Western Australia
+,noname,AU201112_17U,Northern Territory
+,noname,AU201112_21U,Queensland / Coral Sea
+,Freda,AU201213_03U,Queensland / Coral Sea
+,Mitchell,AU201213_04U,Western Australia
+,Narelle,AU201213_05U,Western Australia
+,Oswald,AU201213_07U,Queensland / Coral Sea
+,Peta,AU201213_08U,Western Australia
+,Rusty,AU201213_10U,Western Australia
+,noname,AU201213_11U,Western Australia
+,Sandra,AU201213_13U,Queensland / Coral Sea
+,Tim,AU201213_14U,Queensland / Coral Sea
+,Victoria,AU201213_17U,Western Australia
+,Zane,AU201213_18U,Queensland / Coral Sea
+,Alessia,AU201314_01U,Northern Territory
+,Bruce,AU201314_03U,Western Australia
+,Christine,AU201314_04U,Western Australia
+,Dylan,AU201314_07U,Queensland / Coral Sea
+,Fletcher,AU201314_08U,Northern Territory
+,noname,AU201314_09U,Western Australia
+,Edna,AU201314_10U,Queensland / Coral Sea
+,Hadi,AU201314_13U,Queensland / Coral Sea
+,Gillian,AU201314_14U,Western Australia
+,Ita,AU201314_15U,Queensland / Coral Sea
+,Jack,AU201314_16U,Western Australia
+,Bakung,AU201415_02U,Western Australia
+,Kate,AU201415_04U,Western Australia
+,Lam,AU201415_13U,Northern Territory
+,Marcia,AU201415_14U,Queensland / Coral Sea
+,Olwyn,AU201415_16U,Western Australia
+,Nathan,AU201415_17U,Queensland / Coral Sea
+,Ikola,AU201415_19U,Western Australia
+,Quang,AU201415_21U,Western Australia
+,Raquel,AU201415_24U,Queensland / Coral Sea
+,noname,AU201516_05U,Northern Territory
+,Stan,AU201516_08U,Western Australia
+,Uriah,AU201516_09U,Western Australia
+,Tatiana,AU201516_10U,Queensland / Coral Sea
+,noname,AU201516_14U,Queensland / Coral Sea
+,noname,AU201617_06U,Western Australia
+,Yvette,AU201617_07U,Western Australia
+,noname,AU201617_14U,Western Australia
+,Alfred,AU201617_19U,Northern Territory
+,Blanche,AU201617_20U,Northern Territory
+,Unnamed,AU201617_22U,Western Australia
+,Caleb,AU201617_23U,Western Australia
+,Debbie,AU201617_24U,Queensland / Coral Sea
+,Ernie,AU201617_26U,Western Australia
+,noname,AU201617_27U,Western Australia
+,Frances,AU201617_29U,Northern Territory
+,Greg,AU201617_30U,Western Australia
+,Cempaka,AU201718_02U,Western Australia
+,Dahlia,AU201718_03U,Western Australia
+,Hilda,AU201718_06U,Western Australia
+,Irving,AU201718_08U,Western Australia
+,Joyce,AU201718_09U,Western Australia
+,Kelvin,AU201718_17U,Western Australia
+,Marcus,AU201718_20U,Western Australia
+,Linda,AU201718_21U,Queensland / Coral Sea
+,Nora,AU201718_22U,Queensland / Coral Sea
+,Iris,AU201718_24U,Queensland / Coral Sea
+,Owen,AU201819_04U,Queensland / Coral Sea
+,Kenanga,AU201819_05U,Western Australia
+,Penny,AU201819_07U,Queensland / Coral Sea
+,noname,AU201819_11U,Western Australia
+,Riley,AU201819_12U,Western Australia
+,Oma,AU201819_14U,Queensland / Coral Sea
+,Savannah,AU201819_17U,Western Australia
+,Veronica,AU201819_19U,Western Australia
+,Trevor,AU201819_20U,Queensland / Coral Sea
+,Wallace,AU201819_21U,Western Australia
+,Lili,AU201819_25U,Western Australia
+,Ann,AU201819_26U,Queensland / Coral Sea
+,Blake,AU201920_02U,Western Australia
+,Claudia,AU201920_03U,Western Australia
+,Damien,AU201920_05U,Western Australia
+,Uesi,AU201920_06U,Queensland / Coral Sea
+,Esther,AU201920_07U,Northern Territory
+,Ferdinand,AU201920_08U,Western Australia
+,noname,AU201920_09U,Western Australia
+,Gretel,AU201920_10U,Queensland / Coral Sea
+,noname,AU201920_11U,Queensland / Coral Sea
+,Harold,AU201920_12U,Western Australia
+,Mangga,AU201920_17U,Western Australia
+,noname,AU202021_02U,Western Australia
+,Imogen,AU202021_05U,Queensland / Coral Sea
+,noname,AU202021_06U,Western Australia
+,Joshua,AU202021_07U,Western Australia
+,noname,AU202021_08U,Western Australia
+,Kimi,AU202021_09U,Queensland / Coral Sea
+,noname,AU202021_10U,Western Australia
+,Lucas,AU202021_11U,Queensland / Coral Sea
+,noname,AU202021_12U,Western Australia
+,Marian,AU202021_15U,Western Australia
+,Niran,AU202021_17U,Queensland / Coral Sea
+,noname,AU202021_21U,Western Australia
+,Seroja,AU202021_22U,Western Australia
+,Odette,AU202021_23U,Western Australia
+,noname,AU202021_24U,Western Australia
+,Paddy,AU202122_02U,Western Australia
+,Teratai,AU202122_05U,Western Australia
+,Ruby,AU202122_07U,Queensland / Coral Sea
+,Seth,AU202122_08U,Queensland / Coral Sea
+,Tiffany,AU202122_10U,Northern Territory
+,noname,AU202122_16U,Queensland / Coral Sea
+,Dovi,AU202122_18U,Queensland / Coral Sea
+,Vernon,AU202122_22U,Western Australia
+,Anika,AU202122_23U,Western Australia
+,noname,AU202122_25U,Western Australia
+,Billy,AU202122_27U,Western Australia
+,Charlotte,AU202122_28U,Western Australia
+,noname,AU202122_30U,Western Australia
+,noname,AU202122_34U,Western Australia
+,Karim,AU202122_36U,Western Australia
+,noname,AU202122_37U,Western Australia
+,noname,AU202223_01U,Western Australia
+,noname,AU202223_02U,Western Australia
+,Darian,AU202223_05U,Western Australia
+,Ellie,AU202223_06U,Western Australia
+,noname,AU202223_07U,Queensland / Coral Sea
+,Irene,AU202223_08U,Queensland / Coral Sea
+,Dingani,AU202223_11U,Western Australia
+,Freddy,AU202223_13U,Western Australia
+,Gabrielle,AU202223_14U,Queensland / Coral Sea
+,noname,AU202223_16U,Northern Territory
+,Kevin,AU202223_18U,Queensland / Coral Sea
+,Herman,AU202223_21U,Western Australia
+,Ilsa,AU202223_23U,Western Australia
+,Jasper,AU202324_02U,Queensland / Coral Sea
+,Anggrek,AU202324_04U,Western Australia
+,Kirrily,AU202324_05U,Queensland / Coral Sea
+,noname,AU202324_06U,Queensland / Coral Sea
+,Lincoln,AU202324_07U,Western Australia
+,Neville,AU202324_08U,Western Australia
+,Megan,AU202324_09U,Northern Territory
+,Olga,AU202324_11U,Western Australia
+,Paul,AU202324_13U,Queensland / Coral Sea
+,Robyn,AU202425_01U,Western Australia
+,noname,AU202425_07U,Western Australia
+,noname,AU202425_09U,Western Australia
+,Sean,AU202425_11U,Western Australia
+,Taliah,AU202425_14U,Western Australia
+,Vince,AU202425_15U,Western Australia
+,Zelia,AU202425_18U,Western Australia
+,Bianca,AU202425_21U,Western Australia
+,Alfred,AU202425_22U,Queensland / Coral Sea
+,noname,AU202425_25U,Western Australia
+,Courtney,AU202425_27U,Western Australia
+,Dianne,AU202425_28U,Western Australia
+,Errol,AU202425_29U,Western Australia
+,noname,AU202425_30U,Northern Territory
+,noname,AU202425_33U,Northern Territory
+,Fina,AU202526_02U,Northern Territory
+,Grant,AU202526_03U,Western Australia
+,Bakung,AU202526_05U,Western Australia
+,noname,AU202526_07U,Northern Territory
+,Hayley,AU202526_08U,Western Australia
+,Iggy,AU202526_10U,Western Australia
+,Jenna,AU202526_11U,Western Australia
+,Koji,AU202526_12U,Queensland / Coral Sea
+,Luana,AU202526_16U,Western Australia
+,Mitchell,AU202526_21U,Western Australia
+,noname,AU202526_28U,Western Australia
+,noname,AU202526_29U,Queensland / Coral Sea
+,noname,AU202526_30U,Western Australia
+,Narelle,AU202526_34U,Northern Territory
+,Maila,AU202526_37U,Queensland / Coral Sea
