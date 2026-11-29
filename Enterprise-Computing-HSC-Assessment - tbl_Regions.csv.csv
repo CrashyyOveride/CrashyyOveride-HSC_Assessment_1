@@ -1,0 +1,10 @@
+,,,,,
+,,,,,
+,Region_ID,State_or_Zone,Coastal_Exposure,Major_Population_Centres,Lead_Emergency_Agency
+,Western Australia,WA,High (Indian Ocean),"Broome, Port Hedland, Karratha",DFES WA
+,Northern Territory,NT,High (Top End / Gulf),"Darwin, Nhulunbuy",NTES
+,Queensland / Coral Sea,QLD,High (Coral Sea / Pacific),"Cairns, Townsville, Mackay, Brisbane",QFES
+,NSW - North Rivers,NSW,High (Subtropical North Coast),"Tweed Heads, Byron Bay, Ballina, Coffs Harbour",NSW SES (Northern Zone)
+,NSW - Mid North Coast & Hunter,NSW,Moderate (Central Coastline),"Port Macquarie, Taree, Newcastle",NSW SES (Northern / Metro)
+,NSW - Sydney & South Coast,NSW,Low-Moderate (Temperate Coast),"Sydney, Wollongong, Nowra",NSW SES (Metro / Southern)
+,Offshore / Coral Sea,Offshore,Low (Open Ocean),None (Maritime Shipping Lanes),AMSA / BOM

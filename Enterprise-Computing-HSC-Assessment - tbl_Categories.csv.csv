@@ -1,0 +1,7 @@
+,Category_Level,Category_Label,Min_Wind_kmh,Max_Wind_kmh,Damage_Description
+,0,Sub-Cyclone / Low,0,62,Gale-force winds not yet reached; heavy rainfall and localised flooding possible.
+,1,Category 1 (Minor),63,88,"Negligible house damage; damage to some crops, trees and caravans."
+,2,Category 2 (Moderate),89,117,"Minor house damage; significant damage to signs, trees and heavy caravans."
+,3,Category 3 (Major),118,159,Some roof and structural damage; power failures likely.
+,4,Category 4 (Extreme),160,199,Significant roofing loss and structural damage; dangerous airborne debris.
+,5,Category 5 (Catastrophic),200,350,Extremely dangerous with widespread destruction and structural failure.
