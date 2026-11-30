@@ -45,7 +45,8 @@ Instead of typing out long damage descriptions on thousands of rows, I stored th
 ### Coastal Regions to Observations (`tbl_NSW_Coastal_Regions` to `tbl_Observations`)
 I set up `tbl_NSW_Coastal_Regions` with `Region_ID` as the Primary Key to store the four latitude zones (`OUTSIDE_NSW`, `NSW_NORTH_RIVERS`, `NSW_MID_HUNTER`, and `NSW_SYDNEY_SOUTH`). Linking this to the `Region_ID` Foreign Key in `tbl_Observations` makes it easy for NSW SES and insurance analysts to filter storms by NSW coastal region.
 
-<img width="841" height="583" alt="Screenshot 2026-11-20 at 10 16 47 pm" src="https://github.com/user-attachments/assets/6172002a-7e23-4416-92d0-b863dd99c08c" />
+<img width="1011" height="368" alt="Screenshot 2026-11-30 at 8 52 21 pm" src="https://github.com/user-attachments/assets/f32fc08b-e5da-4ebe-813f-92bb2afd7db7" />
+
 
 
 
