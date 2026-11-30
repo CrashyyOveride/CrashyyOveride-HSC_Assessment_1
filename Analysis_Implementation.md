@@ -82,10 +82,11 @@ Instead of storing static summary tables that go out of sync, I wrote **10 dynam
 
 ---
 
-### C. Interactive Cloud Dashboard (`Datawrapper`)
+### C. Interactive Cloud Dashboard (`Datawrapper`) OR Interactive Insights 
 To let non-technical stakeholders explore the findings without needing to write SQL, I published two interactive visualisations backed by cloud storage (Google Drive and GitHub):
 * **Interactive Symbol Map:** Plots all 350 cyclones across Australia, sized and colour-coded by BOM severity (Categories 2 to 5) with hover tooltips showing `Name`, `Season`, `Peak Wind (km/h)`, and `Category`.
   * **Live Map Link:** [https://datawrapper.dwcdn.net/0s4A8/1/](https://datawrapper.dwcdn.net/tvwBN/3/) 
-* **Interactive Scatter Plot (1964 to 2025):** Tracks peak sustained wind speeds across six decades with dashed horizontal BOM threshold lines (118 km/h, 160 km/h, and 200 km/h) and clickable category legend filtering.
   * **Live Scatter Plot Link:** [https://datawrapper.dwcdn.net/0s4A8/1/](https://datawrapper.dwcdn.net/0s4A8/1/)
-  * **Live column graph Link:** [https://datawrapper.dwcdn.net/F6Kjv/1/](https://datawrapper.dwcdn.net/F6Kjv/1/)
+  * **Live Column Graph Link:** [https://datawrapper.dwcdn.net/F6Kjv/1/](https://datawrapper.dwcdn.net/F6Kjv/1/)
+  * **Live Donut Graph Link:** [https://datawrapper.dwcdn.net/MdCML/1/](https://datawrapper.dwcdn.net/MdCML/1/ ) 
+  * **Live Double Compare Column Graph Link:** [https://datawrapper.dwcdn.net/xh5HP/1/](https://datawrapper.dwcdn.net/xh5HP/1/) 
