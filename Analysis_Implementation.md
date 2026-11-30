@@ -88,3 +88,4 @@ To let non-technical stakeholders explore the findings without needing to write 
   * **Live Map Link:** [https://datawrapper.dwcdn.net/0s4A8/1/](https://datawrapper.dwcdn.net/tvwBN/3/) 
 * **Interactive Scatter Plot (1964 to 2025):** Tracks peak sustained wind speeds across six decades with dashed horizontal BOM threshold lines (118 km/h, 160 km/h, and 200 km/h) and clickable category legend filtering.
   * **Live Scatter Plot Link:** [https://datawrapper.dwcdn.net/0s4A8/1/](https://datawrapper.dwcdn.net/0s4A8/1/)
+  * **Live column graph Link:** [https://datawrapper.dwcdn.net/F6Kjv/1/](https://datawrapper.dwcdn.net/F6Kjv/1/)
