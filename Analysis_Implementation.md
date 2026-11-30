@@ -90,3 +90,4 @@ To let non-technical stakeholders explore the findings without needing to write 
   * **Live Column Graph Link:** [https://datawrapper.dwcdn.net/F6Kjv/1/](https://datawrapper.dwcdn.net/F6Kjv/1/)
   * **Live Donut Graph Link:** [https://datawrapper.dwcdn.net/MdCML/1/](https://datawrapper.dwcdn.net/MdCML/1/ ) 
   * **Live Double Compare Column Graph Link:** [https://datawrapper.dwcdn.net/xh5HP/1/](https://datawrapper.dwcdn.net/xh5HP/1/) 
+  * **Live Area Graph Link:** [https://datawrapper.dwcdn.net/c19bB/2/](https://datawrapper.dwcdn.net/c19bB/2/)
